@@ -116,15 +116,18 @@ plt.show()
 
 ### Global Thresholding :
 
-<img width="202" height="240" alt="image" src="https://github.com/user-attachments/assets/1b8c9134-6857-4981-9cb7-27c26f7d2016" />
+<img width="157" height="198" alt="image" src="https://github.com/user-attachments/assets/d4b45f53-84c0-4fc3-81f8-afe4e9d6e460" />
+
 
 ### Adaptive Thresholding :
 
-<img width="235" height="237" alt="image" src="https://github.com/user-attachments/assets/853bdaf6-0672-4b1d-bf7d-f061a2522d77" />
+<img width="192" height="206" alt="image" src="https://github.com/user-attachments/assets/c5e08ec9-f089-490b-a3e3-d7e2fb3930bf" />
+
 
 ### Otsu's Method :
  
-<img width="232" height="242" alt="image" src="https://github.com/user-attachments/assets/5f859263-2200-4b7a-ab77-fff13735e0f0" />
+<img width="177" height="208" alt="image" src="https://github.com/user-attachments/assets/ab285e80-c12f-4213-ace8-23943c7a283a" />
+
 
 
 
