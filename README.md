@@ -30,20 +30,20 @@ Load the input image using OpenCV.
 Convert the input image into grayscale format.
 
 ## Step 4: Global Thresholding
-Select a fixed threshold value.
-Apply thresholding to separate foreground and background pixels.
-Display the thresholded image.
+* Select a fixed threshold value.
+* Apply thresholding to separate foreground and background pixels.
+* Display the thresholded image.
 
 ## Step 5: Adaptive Thresholding
-Compute threshold values for small regions of the image.
-Apply Adaptive Mean Thresholding.
-Apply Adaptive Gaussian Thresholding.
-Display the segmented images.
+* Compute threshold values for small regions of the image.
+* Apply Adaptive Mean Thresholding.
+* Apply Adaptive Gaussian Thresholding.
+* Display the segmented images.
 
 ## Step 6: Otsu's Thresholding
-Automatically determine the optimal threshold value.
-Apply Otsu's thresholding technique.
-Display the segmented image.
+* Automatically determine the optimal threshold value.
+* Apply Otsu's thresholding technique.
+* Display the segmented image.
 
 ## Step 7:
 Compare the results obtained from Global, Adaptive, and Otsu's thresholding methods.
