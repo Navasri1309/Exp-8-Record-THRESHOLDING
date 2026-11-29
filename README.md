@@ -110,20 +110,21 @@ plt.show()
 
 ## Output :
 
+```
 <img width="621" height="248" alt="image" src="https://github.com/user-attachments/assets/623ba730-515c-412a-97c7-7ad87461f543" />
+```
 
-
-
+```
 <img width="202" height="240" alt="image" src="https://github.com/user-attachments/assets/1b8c9134-6857-4981-9cb7-27c26f7d2016" />
+```
 
-
-
+```
 <img width="235" height="237" alt="image" src="https://github.com/user-attachments/assets/853bdaf6-0672-4b1d-bf7d-f061a2522d77" />
+```
 
-
-
+```
 <img width="232" height="242" alt="image" src="https://github.com/user-attachments/assets/5f859263-2200-4b7a-ab77-fff13735e0f0" />
-
+```
 
 
 ## Result
