@@ -1,4 +1,4 @@
-<img width="621" height="248" alt="image" src="https://github.com/user-attachments/assets/d16c63ae-d790-47fa-9c4e-9421669f53d8" /># Exp-8-Record-THRESHOLDING
+# Exp-8-Record-THRESHOLDING
 
 ### Name: NAVASRI B
 
